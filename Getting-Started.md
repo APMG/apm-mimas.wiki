@@ -19,7 +19,7 @@ For example, this:
 import { Image } from '@apmg/mimas'
 import { imageData } from './data/image'
 
-<Image image={imageData} aspectRatio='widescreen' />
+<Image image={ imageData } aspectRatio='widescreen' />
 ```
 
 ```html
