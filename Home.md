@@ -1,4 +1,4 @@
-[![MPR Logo](../public/mpr-logo-footer.svg)](/docs)
+# Getting Started
 
 [![NPM Stable Release](https://badgen.net/npm/v/@apmg/mimas)](https://www.npmjs.com/package/@apmg/mimas)
 [![MIT License](https://badgen.net/badge/license/MIT/blue)](https://github.com/apmg/apm-mimas/blob/master/LICENSE.md)
